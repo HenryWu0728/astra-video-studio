@@ -1,0 +1,7 @@
+# Preserve original upstream license files byte for byte.
+public/assets/fonts/OFL.txt -text -whitespace
+public/assets/fonts/*-OFL.txt -text -whitespace
+*.png binary
+*.ttf binary
+*.wav binary
+*.mp4 binary

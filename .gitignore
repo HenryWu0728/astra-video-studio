@@ -1,0 +1,16 @@
+node_modules/
+.tools/
+.cache/
+.remotion/
+dist/
+build/
+out/
+.DS_Store
+.env
+.env.*
+*.log
+exports/
+public/assets/plates/
+public/assets/audio/*.wav
+references/
+.agents/

@@ -1,0 +1,612 @@
+[
+  {
+    "name": "horn28",
+    "type": "horn",
+    "path": "Brass/F Horn/sus/MOHorn_sus_G1_v3_1.wav",
+    "id": "e824ccfe9f9b0a33e31151cec90e838dc769d949",
+    "midi": 43,
+    "offset": 0,
+    "count": 161462,
+    "rms": 0.33147
+  },
+  {
+    "name": "horn19",
+    "type": "horn",
+    "path": "Brass/F Horn/sus/MOHorn_sus_D2_v3_1.wav",
+    "id": "aec5cfdb8e2532338f69f6726c77c1d8e5044f0d",
+    "midi": 50,
+    "offset": 161462,
+    "count": 161760,
+    "rms": 0.58835
+  },
+  {
+    "name": "horn6",
+    "type": "horn",
+    "path": "Brass/F Horn/sus/MOHorn_sus_A2_v3_1.wav",
+    "id": "d4088d29905d60944c524d443f66c55035301e47",
+    "midi": 57,
+    "offset": 323222,
+    "count": 161828,
+    "rms": 0.41832
+  },
+  {
+    "name": "horn12",
+    "type": "horn",
+    "path": "Brass/F Horn/sus/MOHorn_sus_C3_v3_1.wav",
+    "id": "69e3187ccc4d4338931d412a9f50978ca576db5c",
+    "midi": 60,
+    "offset": 485050,
+    "count": 160759,
+    "rms": 0.48413
+  },
+  {
+    "name": "trombone24",
+    "type": "trombone",
+    "path": "Brass/Tenor Trombone/sus/tenortbn_sus_F1_v3_1.wav",
+    "id": "81a07a374fad649fb6d2589cea8756b0af3fc8f2",
+    "midi": 41,
+    "offset": 645809,
+    "count": 161847,
+    "rms": 0.28579
+  },
+  {
+    "name": "trombone21",
+    "type": "trombone",
+    "path": "Brass/Tenor Trombone/sus/tenortbn_sus_D2_v3_1.wav",
+    "id": "eef36ce79c6497eacde16aca18edbfbd0418e837",
+    "midi": 50,
+    "offset": 807656,
+    "count": 161449,
+    "rms": 0.33104
+  },
+  {
+    "name": "trumpet7",
+    "type": "trumpet",
+    "path": "Brass/Trumpet/sus/Sum_SHTrumpet_sus_C3_v3_rr1.wav",
+    "id": "d5490467cf68db010843924b975fd71edfc41273",
+    "midi": 60,
+    "offset": 969105,
+    "count": 161847,
+    "rms": 0.21935
+  },
+  {
+    "name": "trumpet19",
+    "type": "trumpet",
+    "path": "Brass/Trumpet/sus/Sum_SHTrumpet_sus_G3_v3_rr1.wav",
+    "id": "a301819024fe8d1fb8cdf86f9b5d0d8121c8c073",
+    "midi": 67,
+    "offset": 1130952,
+    "count": 161847,
+    "rms": 0.30542
+  },
+  {
+    "name": "trumpet13",
+    "type": "trumpet",
+    "path": "Brass/Trumpet/sus/Sum_SHTrumpet_sus_D4_v3_rr1.wav",
+    "id": "815560ece9f2e8d0ad6a33ba24a014345ea59814",
+    "midi": 74,
+    "offset": 1292799,
+    "count": 161847,
+    "rms": 0.44275
+  },
+  {
+    "name": "shortCello14",
+    "type": "shortCello",
+    "path": "Strings/Cello Section/spic/spic_C1_v2_RR1.wav",
+    "id": "a8bd5d4e51a6c38c7ce1949cd1b50850eecb51e6",
+    "midi": 36,
+    "offset": 1454646,
+    "count": 33154,
+    "rms": 0.4718
+  },
+  {
+    "name": "shortCello30",
+    "type": "shortCello",
+    "path": "Strings/Cello Section/spic/spic_E1_v2_RR1.wav",
+    "id": "9d40bd22e27a51218e404019a2b5920529cb2015",
+    "midi": 40,
+    "offset": 1487800,
+    "count": 33334,
+    "rms": 0.32198
+  },
+  {
+    "name": "shortCello46",
+    "type": "shortCello",
+    "path": "Strings/Cello Section/spic/spic_G1_v2_RR1.wav",
+    "id": "373cf1dd9138334460fe9c108e31a3a257d22497",
+    "midi": 43,
+    "offset": 1521134,
+    "count": 33330,
+    "rms": 0.39911
+  },
+  {
+    "name": "shortCello6",
+    "type": "shortCello",
+    "path": "Strings/Cello Section/spic/spic_B1_v2_RR1.wav",
+    "id": "7ea6d7230a2c6c29cd6750c9ff3357edb6621ee5",
+    "midi": 47,
+    "offset": 1554464,
+    "count": 33140,
+    "rms": 0.34912
+  },
+  {
+    "name": "shortCello22",
+    "type": "shortCello",
+    "path": "Strings/Cello Section/spic/spic_D2_v2_RR1.wav",
+    "id": "feaa6ecee38e4b5dd478aaf88c2cb1264cc45c4c",
+    "midi": 50,
+    "offset": 1587604,
+    "count": 33257,
+    "rms": 0.36468
+  },
+  {
+    "name": "shortCello38",
+    "type": "shortCello",
+    "path": "Strings/Cello Section/spic/spic_F2_v2_RR1.wav",
+    "id": "3c0258c27207d83e8f932c732c74534b077e3c08",
+    "midi": 53,
+    "offset": 1620861,
+    "count": 33201,
+    "rms": 0.34156
+  },
+  {
+    "name": "shortCello2",
+    "type": "shortCello",
+    "path": "Strings/Cello Section/spic/spic_A2_v2_RR1.wav",
+    "id": "6023bf05728d62289c152b3deb52f0e194dbf146",
+    "midi": 57,
+    "offset": 1654062,
+    "count": 32460,
+    "rms": 0.40346
+  },
+  {
+    "name": "cello7",
+    "type": "cello",
+    "path": "Strings/Cello Section/susvib/susvib_C1_v3_1.wav",
+    "id": "d3820a6d57daf9a202a000bff0fa082a3f77acf6",
+    "midi": 36,
+    "offset": 1686522,
+    "count": 161834,
+    "rms": 0.42639
+  },
+  {
+    "name": "cello24",
+    "type": "cello",
+    "path": "Strings/Cello Section/susvib/susvib_G1_v3_1.wav",
+    "id": "35971538059e18b8f38cdc556630967777a0a0d5",
+    "midi": 43,
+    "offset": 1848356,
+    "count": 161431,
+    "rms": 0.46243
+  },
+  {
+    "name": "cello11",
+    "type": "cello",
+    "path": "Strings/Cello Section/susvib/susvib_D2_v3_1.wav",
+    "id": "fdb46242bb68876ad275b9b8ed10c4b8508b9292",
+    "midi": 50,
+    "offset": 2009787,
+    "count": 161783,
+    "rms": 0.42801
+  },
+  {
+    "name": "cello1",
+    "type": "cello",
+    "path": "Strings/Cello Section/susvib/susvib_A2_v3_1.wav",
+    "id": "ad696c6ad3cbacb37b6d9cf4f26da4a54521e7ce",
+    "midi": 57,
+    "offset": 2171570,
+    "count": 161533,
+    "rms": 0.34583
+  },
+  {
+    "name": "harp0",
+    "type": "harp",
+    "path": "Strings/Harp/KSHarp_A2_mf.wav",
+    "id": "265383d75cb23b2882ca297e6c50908e3ec8247a",
+    "midi": 44.936,
+    "offset": 2333103,
+    "count": 170459,
+    "rms": 0.44491
+  },
+  {
+    "name": "harp7",
+    "type": "harp",
+    "path": "Strings/Harp/KSHarp_C3_mf.wav",
+    "id": "20e91e167e86132bb16601f682c90444779d8a23",
+    "midi": 47.936,
+    "offset": 2503562,
+    "count": 171990,
+    "rms": 0.49361
+  },
+  {
+    "name": "harp14",
+    "type": "harp",
+    "path": "Strings/Harp/KSHarp_E3_mf.wav",
+    "id": "5c6c7410ae0ff7800214931f9db9a7f52db5987e",
+    "midi": 51.936,
+    "offset": 2675552,
+    "count": 169927,
+    "rms": 0.35798
+  },
+  {
+    "name": "harp21",
+    "type": "harp",
+    "path": "Strings/Harp/KSHarp_G3_mf.wav",
+    "id": "a2f7fcc2bce81d039d9c0c529a94159f589f36e1",
+    "midi": 54.936,
+    "offset": 2845479,
+    "count": 169164,
+    "rms": 0.41804
+  },
+  {
+    "name": "harp10",
+    "type": "harp",
+    "path": "Strings/Harp/KSHarp_D4_mf.wav",
+    "id": "342eec5072e2c0a7fb7cb03b6f5b46d84ed6ac69",
+    "midi": 61.936,
+    "offset": 3014643,
+    "count": 171003,
+    "rms": 0.38697
+  },
+  {
+    "name": "harp1",
+    "type": "harp",
+    "path": "Strings/Harp/KSHarp_A4_mf.wav",
+    "id": "acbece38a84e886cb5516e0f29d6ff5d38900fe1",
+    "midi": 68.936,
+    "offset": 3185646,
+    "count": 171217,
+    "rms": 0.3362
+  },
+  {
+    "name": "harp15",
+    "type": "harp",
+    "path": "Strings/Harp/KSHarp_E5_mf.wav",
+    "id": "20675907d698db011d0c8bc72cf9af4e7a1ac971",
+    "midi": 75.936,
+    "offset": 3356863,
+    "count": 171054,
+    "rms": 0.42859
+  },
+  {
+    "name": "harp22",
+    "type": "harp",
+    "path": "Strings/Harp/KSHarp_G5_mf.wav",
+    "id": "8e3593345c95368ae9d74591c1046d21de6a8e60",
+    "midi": 78.936,
+    "offset": 3527917,
+    "count": 171221,
+    "rms": 0.27885
+  },
+  {
+    "name": "shortViolin38",
+    "type": "shortViolin",
+    "path": "Strings/Violin Section/Spic/VlnEns_Spic_G2_v2_rr1.wav",
+    "id": "617e0e35885885eced13fb75f1d25603e52852ea",
+    "midi": 55,
+    "offset": 3699138,
+    "count": 33414,
+    "rms": 0.35171
+  },
+  {
+    "name": "shortViolin22",
+    "type": "shortViolin",
+    "path": "Strings/Violin Section/Spic/VlnEns_Spic_D3_v2_rr1.wav",
+    "id": "4894f893f93143180d5234212d0440110dac0b8f",
+    "midi": 62,
+    "offset": 3732552,
+    "count": 33341,
+    "rms": 0.35402
+  },
+  {
+    "name": "shortViolin34",
+    "type": "shortViolin",
+    "path": "Strings/Violin Section/Spic/VlnEns_Spic_F#3_v2_rr1.wav",
+    "id": "f08c57a675190d1f562d4055b8fda58064f69cdc",
+    "midi": 66,
+    "offset": 3765893,
+    "count": 33016,
+    "rms": 0.42235
+  },
+  {
+    "name": "shortViolin6",
+    "type": "shortViolin",
+    "path": "Strings/Violin Section/Spic/VlnEns_Spic_A3_v2_rr1.wav",
+    "id": "fb4ac5e085c3d9e4a0623247a74004cbd8881f9b",
+    "midi": 69,
+    "offset": 3798909,
+    "count": 33121,
+    "rms": 0.45073
+  },
+  {
+    "name": "shortViolin18",
+    "type": "shortViolin",
+    "path": "Strings/Violin Section/Spic/VlnEns_Spic_C4_v2_rr1.wav",
+    "id": "ae3b8629fbbdb12ca1c6627ecdc5c0228ecb9ed0",
+    "midi": 72,
+    "offset": 3832030,
+    "count": 32998,
+    "rms": 0.40149
+  },
+  {
+    "name": "shortViolin30",
+    "type": "shortViolin",
+    "path": "Strings/Violin Section/Spic/VlnEns_Spic_E4_v2_rr1.wav",
+    "id": "f95512f43f61703daa2c436071627ef6b7bb6a9d",
+    "midi": 76,
+    "offset": 3865028,
+    "count": 26420,
+    "rms": 0.35699
+  },
+  {
+    "name": "shortViolin42",
+    "type": "shortViolin",
+    "path": "Strings/Violin Section/Spic/VlnEns_Spic_G4_v2_rr1.wav",
+    "id": "59f932de2ed91cb8148b600a2a1a4fd0e0914421",
+    "midi": 79,
+    "offset": 3891448,
+    "count": 33385,
+    "rms": 0.37347
+  },
+  {
+    "name": "violin19",
+    "type": "violin",
+    "path": "Strings/Violin Section/susVib/VlnEns_susVib_G2_v2.wav",
+    "id": "b7693eb5c9d104fc01e130ee2552dac546ee85f7",
+    "midi": 55,
+    "offset": 3924833,
+    "count": 161061,
+    "rms": 0.36547
+  },
+  {
+    "name": "violin11",
+    "type": "violin",
+    "path": "Strings/Violin Section/susVib/VlnEns_susVib_D3_v2.wav",
+    "id": "31143ae1a31ddd57baa38b3e79a4415b108a0007",
+    "midi": 62,
+    "offset": 4085894,
+    "count": 159146,
+    "rms": 0.3559
+  },
+  {
+    "name": "violin17",
+    "type": "violin",
+    "path": "Strings/Violin Section/susVib/VlnEns_susVib_F#3_v2.wav",
+    "id": "33a19df9d89a5dbb174b9f72e6ae79a07327b2b6",
+    "midi": 66,
+    "offset": 4245040,
+    "count": 160337,
+    "rms": 0.2732
+  },
+  {
+    "name": "violin3",
+    "type": "violin",
+    "path": "Strings/Violin Section/susVib/VlnEns_susVib_A3_v2.wav",
+    "id": "401653718e521b65712da594a53d22184f4a207a",
+    "midi": 69,
+    "offset": 4405377,
+    "count": 160532,
+    "rms": 0.42402
+  },
+  {
+    "name": "violin9",
+    "type": "violin",
+    "path": "Strings/Violin Section/susVib/VlnEns_susVib_C4_v2.wav",
+    "id": "1c8e05059b270f870342a03e19b93882d6dd1e1b",
+    "midi": 72,
+    "offset": 4565909,
+    "count": 161236,
+    "rms": 0.49356
+  },
+  {
+    "name": "violin15",
+    "type": "violin",
+    "path": "Strings/Violin Section/susVib/VlnEns_susVib_E4_v2.wav",
+    "id": "2c33cc296b9b3654fd08fc9e9887042eabee738d",
+    "midi": 76,
+    "offset": 4727145,
+    "count": 159659,
+    "rms": 0.30776
+  },
+  {
+    "name": "violin21",
+    "type": "violin",
+    "path": "Strings/Violin Section/susVib/VlnEns_susVib_G4_v2.wav",
+    "id": "c36674326c6d0b6ae8bf5d20b52b6ddd005719bb",
+    "midi": 79,
+    "offset": 4886804,
+    "count": 159203,
+    "rms": 0.32714
+  },
+  {
+    "name": "violin13",
+    "type": "violin",
+    "path": "Strings/Violin Section/susVib/VlnEns_susVib_D5_v2.wav",
+    "id": "804a72a49c07eed754e377b354f8e54a4805476d",
+    "midi": 86,
+    "offset": 5046007,
+    "count": 159528,
+    "rms": 0.37829
+  },
+  {
+    "name": "bass11",
+    "type": "bass",
+    "path": "VSCO 1 Percussion/drums/bass/bdrum_fff_1.wav",
+    "id": "60f57db445f29e535215fd07e2f264191e7b3322",
+    "midi": null,
+    "offset": 5205535,
+    "count": 142131,
+    "rms": 0.31072
+  },
+  {
+    "name": "bass8",
+    "type": "bass",
+    "path": "VSCO 1 Percussion/drums/bass/bdrum_f_1.wav",
+    "id": "73c4f779f59b275b34888b0025bb0b88b3363959",
+    "midi": null,
+    "offset": 5347666,
+    "count": 145530,
+    "rms": 0.36246
+  },
+  {
+    "name": "mallet1",
+    "type": "mallet",
+    "path": "VSCO 1 Percussion/drums/other/ethnic/giant/mallet/EthnicLargeMallet_hit_ff_1.wav",
+    "id": "8703b5441982fa0a0ded4260e3e054c2be87b012",
+    "midi": null,
+    "offset": 5493196,
+    "count": 63199,
+    "rms": 0.28378
+  },
+  {
+    "name": "mallet0",
+    "type": "mallet",
+    "path": "VSCO 1 Percussion/drums/other/ethnic/giant/mallet/EthnicLargeMallet_hit_f_1.wav",
+    "id": "7022ad161451093e1c7d6e38cf2064be035c4fd2",
+    "midi": null,
+    "offset": 5556395,
+    "count": 63780,
+    "rms": 0.26381
+  },
+  {
+    "name": "sticks2",
+    "type": "sticks",
+    "path": "VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_fff_1.wav",
+    "id": "87bfde7bacaddfee9edc5b43e8bf1e8895823861",
+    "midi": null,
+    "offset": 5620175,
+    "count": 63350,
+    "rms": 0.25338
+  },
+  {
+    "name": "sticks0",
+    "type": "sticks",
+    "path": "VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_f_1.wav",
+    "id": "3bc477042a74225ee2d710971d6643aa87cc45e2",
+    "midi": null,
+    "offset": 5683525,
+    "count": 63658,
+    "rms": 0.29997
+  },
+  {
+    "name": "snare4",
+    "type": "snare",
+    "path": "VSCO 1 Percussion/drums/snare/drum3_marching/snare3_fff_1.wav",
+    "id": "bef8eee65598cf29ca61852e6adcc5c392a4b032",
+    "midi": null,
+    "offset": 5747183,
+    "count": 63945,
+    "rms": 0.29317
+  },
+  {
+    "name": "snare2",
+    "type": "snare",
+    "path": "VSCO 1 Percussion/drums/snare/drum3_marching/snare3_f_1.wav",
+    "id": "186c6ea2555b04b944bdb61a8382e49721822172",
+    "midi": null,
+    "offset": 5811128,
+    "count": 23826,
+    "rms": 0.30933
+  },
+  {
+    "name": "snare3",
+    "type": "snare",
+    "path": "VSCO 1 Percussion/drums/snare/drum3_marching/snare3_f_2.wav",
+    "id": "fccd3a63b7f4b984457004f9a643353eda97c6c8",
+    "midi": null,
+    "offset": 5834954,
+    "count": 32340,
+    "rms": 0.22139
+  },
+  {
+    "name": "crash0",
+    "type": "crash",
+    "path": "VSCO 1 Percussion/varMetal/Cymbals/clash/crash_hit_ff_loose.wav",
+    "id": "9c0d334e7fce7288a3f2082266fee037cb360957",
+    "midi": null,
+    "offset": 5867294,
+    "count": 209123,
+    "rms": 0.2601
+  },
+  {
+    "name": "cymbal14",
+    "type": "cymbal",
+    "path": "VSCO 1 Percussion/varMetal/Cymbals/susp/susp_hit_softmall_f.wav",
+    "id": "ffc95b2c8d10c05aa195871131c24c79aa7e3bbb",
+    "midi": null,
+    "offset": 6076417,
+    "count": 245944,
+    "rms": 0.3073
+  },
+  {
+    "name": "cymbal20",
+    "type": "cymbal",
+    "path": "VSCO 1 Percussion/varMetal/Cymbals/susp/susp_hit_softmall_roll3_ff.wav",
+    "id": "ba570d5741f29763dfc40ccfe725917f3127d017",
+    "midi": null,
+    "offset": 6322361,
+    "count": 226517,
+    "rms": 0.26821
+  },
+  {
+    "name": "chimes55",
+    "type": "chimes",
+    "path": "VSCO 1 Percussion/varMetal/various/windchimes_fastAsc1.wav",
+    "id": "26a57beb9b7ae9450e93c4ab6e3a34055c1dffc9",
+    "midi": null,
+    "offset": 6548878,
+    "count": 158720,
+    "rms": 0.25129
+  },
+  {
+    "name": "flute8",
+    "type": "flute",
+    "path": "Woodwinds/Flute/susvib/LDFlute_susvib_E3_v1_1.wav",
+    "id": "ee1008bf0f9dde16d2c584b0cca67fc79889d298",
+    "midi": 64,
+    "offset": 6707598,
+    "count": 161404,
+    "rms": 0.4299
+  },
+  {
+    "name": "flute0",
+    "type": "flute",
+    "path": "Woodwinds/Flute/susvib/LDFlute_susvib_A3_v1_1.wav",
+    "id": "1e8972d4e28dbf8b48e348b93c7862f29b0edfab",
+    "midi": 69,
+    "offset": 6869002,
+    "count": 159878,
+    "rms": 0.40654
+  },
+  {
+    "name": "flute4",
+    "type": "flute",
+    "path": "Woodwinds/Flute/susvib/LDFlute_susvib_C4_v1_1.wav",
+    "id": "7be22f8b86e5dc405a10f51dd71d44712d23c9aa",
+    "midi": 72,
+    "offset": 7028880,
+    "count": 161389,
+    "rms": 0.49514
+  },
+  {
+    "name": "flute9",
+    "type": "flute",
+    "path": "Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav",
+    "id": "19c052eab97d1e823fd7d8344c05d94dc7dd4733",
+    "midi": 76,
+    "offset": 7190269,
+    "count": 161234,
+    "rms": 0.50042
+  },
+  {
+    "name": "flute1",
+    "type": "flute",
+    "path": "Woodwinds/Flute/susvib/LDFlute_susvib_A4_v1_1.wav",
+    "id": "1202232193c565a79618a1696913714e9fe1ad20",
+    "midi": 81,
+    "offset": 7351503,
+    "count": 161250,
+    "rms": 0.55733
+  }
+]
